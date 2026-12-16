@@ -1,0 +1,11 @@
+project: savantenvs/AMQP-CPP
+target: fuzz_table
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_table/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_table
+    libfuzzer: true
+    timeout: 5

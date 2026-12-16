@@ -1,0 +1,1 @@
+amqps://user:secret@broker.example:5671/vhost?heartbeat=30&connection_timeout=5
